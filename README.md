@@ -3,6 +3,7 @@ Mounty is a GTK 4 and libadwaita desktop application for discovering, mounting a
 
 
 sudo ./install-app.sh
+
 mounty
 
 Version 2.0 replaces the terminal-menu and Tk prototypes with a real desktop architecture:
