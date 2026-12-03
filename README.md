@@ -1,10 +1,7 @@
-# mounty
+# Mounty
 Mounty is a GTK 4 and libadwaita desktop application for discovering, mounting and repairing persistent NFS, SMB/CIFS and iSCSI storage on Linux.
 
-
-sudo ./install-app.sh
-
-mounty
+**Source:** [Mounty 2.0.2 source archive](./mounty-2.0.2-source.tar.gz). Extract it before running the scripts below. Mounting and repairs use a separately installed, authorized system service.
 
 Version 2.0 replaces the terminal-menu and Tk prototypes with a real desktop architecture:
 
